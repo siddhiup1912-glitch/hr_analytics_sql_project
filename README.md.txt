@@ -2,13 +2,13 @@ HR Analytics SQL Project
 
 Project Overview
 
-This project focuses on analyzing employee data using SQL to understand workforce distribution and employee attrition.
+An HR Analytics project using MySQL to analyze employee data and understand workforce distribution and employee attrition.
 
 Dataset
 
-- Total Records: 1470
+- Total Employees: 1,470
 - Domain: Human Resources
-- Dataset: HR Analytics Employee Attrition
+- Dataset: Employee Attrition
 
 Tools Used
 
@@ -16,24 +16,23 @@ Tools Used
 - MySQL Workbench
 - SQL
 
-SQL Concepts Used
+SQL Skills Used
 
-- SELECT
-- WHERE
-- GROUP BY
-- ORDER BY
-- COUNT()
-- SUM()
-- CASE Statements
+- SELECT and WHERE
+- GROUP BY and ORDER BY
 - Aggregate Functions
+- COUNT(), SUM(), AVG()
+- CASE Statements
+- INNER JOIN, LEFT JOIN and RIGHT JOIN
+- Subqueries
 
-Analysis Performed
+Analysis
 
-- Total employee analysis
-- Department-wise employee analysis
-- Department-wise attrition analysis
-- Employee job satisfaction analysis
+- Total employee count
+- Department-wise employee distribution
+- Department-wise attrition
+- Employee job satisfaction
 
-Project Objective
+Objective
 
-To explore employee data and identify useful insights related to workforce distribution and attrition.
+To analyze employee data and generate meaningful insights that can support HR-related decision-making.
